@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Margin</title><link rel="icon" href="icons/icon32.png"><link rel="stylesheet" href="popup.css"></head>
+<body>
+<header class="masthead">
+  <div class="brand"><img data-margin-orb class="mark" src="icons/icon64.png" alt="" aria-hidden="true"><span>margin<span class="period">.</span></span></div>
+  <div class="version">0.6.6 · USER</div>
+</header>
+<section class="headline"><h1>Your highlights<span id="total">0</span></h1><button id="quick-theme" type="button" title="Switch Margin appearance" aria-label="Switch Margin appearance">☾</button></section>
+<main>
+  <label class="search-wrap"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7.4"/><path d="m16 16 5 5"/></svg><input id="search" type="search" autocomplete="off" placeholder="Search your library" aria-label="Search highlights, notes and sources"><kbd>/</kbd></label>
+  <nav class="views" aria-label="Library views">
+    <button id="view-library" class="view active" type="button" aria-pressed="true">My Highlights</button>
+    <button id="view-folders" class="view" type="button" aria-pressed="false">Folders</button>
+    <button id="view-groups" class="view" type="button" aria-pressed="false">Groups</button>
+  </nav>
+  <div id="folder-tools" class="folder-tools" hidden><span class="eyebrow">PERSONAL RESEARCH</span><button id="create-folder" type="button">＋ New folder</button></div>
+  <form id="folder-create-form" class="folder-create-form" hidden><input id="folder-create-name" maxlength="80" placeholder="Folder name" aria-label="New research folder name"><button type="submit">Create</button><button id="cancel-folder" type="button">Cancel</button></form>
+  <div class="filters"><span id="library-title" class="eyebrow">LIBRARY</span><select id="sort" aria-label="Sort sources"><option value="recent">Recent first</option><option value="oldest">Oldest first</option><option value="title">Title A–Z</option><option value="site">Site A–Z</option></select></div>
+  <div id="items" class="source-list" role="region" aria-label="Your saved highlight library"></div><section id="groups-root" class="mg-root" aria-label="Margin Groups" hidden></section>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden><span id="toast-message"></span><button id="undo" hidden>Undo</button></div>
+  <details class="tools"><summary>TOOLS <span>＋</span></summary>
+    <div class="tools-body"><button id="export">Export backup (JSON)</button><button id="import">Import backup (JSON)</button><input id="import-file" type="file" accept="application/json,.json" hidden><button id="recover-last">Restore last deleted highlight</button><button id="recover-folder">Restore last deleted research folder</button><button id="recover-site">Restore last deleted website group</button><label class="setting-row" for="theme"><span>Appearance</span><select id="theme" aria-label="Margin appearance"><option value="system">Follow system</option><option value="dark">Dark</option><option value="light">Light</option></select></label><label class="setting-row" for="pdf-enabled"><span>Handle PDFs in Margin (Chrome 151+)</span><input type="checkbox" id="pdf-enabled"></label><p id="pdf-status">Checking PDF support…</p><button id="account-open">Account (optional)</button><button id="report">Export bug report</button><p id="page-status">Checking the current tab…</p><button id="activate-page" hidden>Activate on current page</button><button id="save-selection" hidden>Save selected text</button></div>
+  </details>
+</main>
+<footer><span>LOCAL FIRST</span><span>OPTIONAL ACCOUNT</span></footer>
+<script src="groups-ui.js"></script>
+<script src="brand.js"></script>
+<script src="popup.js"></script>
+</body></html>

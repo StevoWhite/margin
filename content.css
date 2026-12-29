@@ -1,0 +1,7 @@
+/* v0.3: translucent ink overlays instead of opaque fills. Preserve site text color. */
+::highlight(margin-yellow) { background-color: rgba(244, 197, 52, .34); color: inherit; text-decoration: underline; text-decoration-color: rgba(210,166,35,.80); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+::highlight(margin-pink) { background-color: rgba(231, 116, 167, .30); color: inherit; text-decoration: underline; text-decoration-color: rgba(205,97,145,.78); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+::highlight(margin-blue) { background-color: rgba(101, 179, 231, .33); color: inherit; text-decoration: underline; text-decoration-color: rgba(77,142,205,.80); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+::highlight(margin-lavender) { background-color: rgba(160, 123, 225, .30); color: inherit; text-decoration: underline; text-decoration-color: rgba(140,105,196,.80); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+::highlight(margin-saved) { background-color:rgba(244,197,52,.34); color: inherit; }
+::highlight(margin-focus) { background-color: rgba(248, 144, 54, .36); color: inherit; text-decoration: underline; text-decoration-color: rgba(205,104,28,.95); text-decoration-thickness: 2px; }
