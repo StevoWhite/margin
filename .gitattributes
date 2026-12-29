@@ -1,0 +1,3 @@
+pdf-viewer/pdf.mjs linguist-vendored
+pdf-viewer/pdf.worker.mjs linguist-vendored
+pdf-viewer/wasm/** linguist-vendored
